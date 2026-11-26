@@ -1,0 +1,15 @@
+class Solution:
+    def canAliceWin(self, n: int) -> bool:
+        alice=10
+        bob=alice-1
+        temp=n
+        while temp>=0:
+            temp-=alice
+            alice=alice-2
+            if temp<0:
+                return False
+            temp-=bob
+            bob=bob-2
+            if temp<0:
+                return True
+        return False
